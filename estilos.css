@@ -1,16 +1,62 @@
 body {
-    background-color: #171412;
+    background-color: #171411;
     font-family: Arial, sans-serif;
-    text-align: center;
 }
 
+/* Aca configuraremos el encabezado de la pagina */
+
 .encabezado{
+    text-align: center;
     background-color: #171412;
     padding: 20px 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     border-bottom: 2px solid #49372B;
+}
+
+.logo {
+    color: #49372B;
+}
+
+/* Parte dedicada para la pagina principal "index.html */
+
+.navegacion {
+    border-radius: 10px;
+    margin-left: 300px;
+    margin-right: 300px;
+    text-align: center;
+    background-color: rgba(242, 229, 213, 0.5);
+}
+
+a {
+    color: #38251E;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.Bienvenida {
+    height: 1000px;
+    text-align: center;
+    background-image: url("Imagenes/Eslogan.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    color: #171411;
+    padding: 80px 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
+}
+
+.eslogan{
+    font-weight: bold;
+    margin-top: 700px;
+    margin-left: 300px;
+    margin-right: 300px;
+    padding: 10px 50px;
+    background-color: rgba(255, 255, 255, 0.322);
+    border-radius: 10px;
 }
 
 .menu {
@@ -26,40 +72,4 @@ body {
     border-radius: 6px;
     font-size: 14px;
     transition: 0.3s;
-}
-
-.menu a:hover {
-    background-color: #8B5E3C;
-    color: white;
-}
-
-.logo{
-    text-align: left;
-}
-
-.logo h2{
-    color: #F2E5D5;
-    font-size: 28px;
-    letter-spacing: 2px;
-}
-
-.logo span{
-    color: #F2E5D5;
-    font-size: 11px;
-}
-
-h1 {
-    color: #F2E5D5;
-    font-size: 36px;
-    text-align: left;
-}
-
-h3{
-    color: #F2E5D5;
-    font-size: 24px;
-}
-
-p {
-    color: #F2E5D5;
-    font-size: 18px;
 }

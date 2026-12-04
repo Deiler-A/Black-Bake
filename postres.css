@@ -1,0 +1,268 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #171412;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.encabezado {
+    background-color: #171412;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 2px solid #49372B;
+}
+
+.logo {
+    text-align: center;
+}
+
+.logo h2 {
+    color: #F2E5D5;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.logo span {
+    color: #F2E5D5;
+    font-size: 11px;
+}
+
+.navegacion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.navegacion a {
+    color: #F2E5D5;
+    background-color: #38251E;
+    text-decoration: none;
+    padding: 10px 13px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navegacion a:hover {
+    background-color: #8B5E3C;
+    color: white;
+}
+
+.presentacionPostres {
+    padding: 32px 20px 15px;
+}
+
+.presentacionPostres h1 {
+    color: #F2E5D5;
+    font-size: 30px;
+    text-align: center;
+}
+
+.presentacionPostres p {
+    color: #C7B6A5;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.buscador {
+    padding: 20px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.buscador h2 {
+    color: #F2E5D5;
+    font-size: 23px;
+}
+
+.barraBusqueda {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #F2E5D5;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.barraBusqueda span {
+    font-size: 20px;
+}
+
+.barraBusqueda input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #171412;
+    font-size: 16px;
+}
+
+.barraBusqueda:focus-within {
+    outline: 2px solid #8B5E3C;
+}
+
+.categorias h3 {
+    color: #F2E5D5;
+    font-size: 19px;
+}
+
+.listaCategorias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.listaCategorias button {
+    background-color: #38251E;
+    color: #F2E5D5;
+    border: 1px solid #49372B;
+    padding: 13px 8px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.listaCategorias button:hover {
+    background-color: #8B5E3C;
+    color: white;
+}
+
+.catalogo {
+    padding: 30px 20px 50px;
+}
+
+.tituloCatalogo h2 {
+    color: #F2E5D5;
+    font-size: 26px;
+}
+
+.tituloCatalogo p {
+    color: #C7B6A5;
+    font-size: 15px;
+}
+
+.contenedorTarjetas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.tarjetaPostre {
+    background-color: #38251E;
+    border: 1px solid #49372B;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.tarjetaPostre a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.tarjetaPostre img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.informacionTarjeta {
+    padding: 15px;
+}
+
+.informacionTarjeta h3 {
+    color: #F2E5D5;
+    font-size: 21px;
+    margin: 5px 0 10px;
+}
+
+.informacionTarjeta p {
+    color: #C7B6A5;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.informacionTarjeta span {
+    display: inline-block;
+    color: #D6A77A;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.tarjetaPostre:hover {
+    transform: translateY(-5px);
+    border-color: #8B5E3C;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.piePagina {
+    border-top: 2px solid #49372B;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.piePagina p {
+    color: #C7B6A5;
+    font-size: 13px;
+}
+
+@media (min-width: 600px) {
+    .listaCategorias {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contenedorTarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .encabezado {
+        flex-direction: row;
+        justify-items: space-between;
+        padding: 20px 50px;
+    }
+
+    .logo {
+        text-align: left;
+    }
+
+    .navegacion {
+        gap: 12px;
+    }
+
+    .presentacionPostres {
+        padding: 50px 20px 20px;
+    }
+
+    .presentacionPostres h1 {
+        font-size: 38px;
+    }
+
+    .contenedorTarjetas {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    .tarjetaPostre img {
+        height: 220px;
+    }
+}

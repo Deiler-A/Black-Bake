@@ -1,35 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="estilo.css">
+    <title>Postres</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="postres.css">
 </head>
-<header class="Encabezado">
-    <div class="logo">
-        <h2>Black Bake</h2>
-        <span>BAKERY & DESSERTS</span>
-    </div>
-    <nav class="navegacion">
-        <a href="index.html">Inicio</a>
-        <a href="postres.html">Postres</a>
-        <a href="nosotros.html">Nosotros</a>
-        <a href="creadores.html">Creadores</a>
-    </nav>
-</header>
-<body>
-    <h1>Postres</h1>
-    <h2>Brownie</h2>
-    <img src="Imagenes/Brownie1.jpg">
-    <p>Biscocho de chocolate compacto y denso</p>
-    <p>Textura: Es mas denso que un pastel tradicional porque suele llevar poca o nada de levadura</p>
-    <p>Ingredientes base: Se prepara con chocolate negro o cacao, mantequilla, azucar, huevos y harina</p>
 
-    <h2>Cupcake</h2>
-    <img src="Imagenes/cupcakes-1.webp">
-    <p>pequeña tarta o bizcocho individual diseñada para una sola persona</p>
-    <p>Textura: Su masa es tierna, similar a un bizcocho, dandole esa textura suave y esponjosa</p>
-    <p>Ingredientes: Elaborada comunmente con mantequilla, azucar, huevos y leche o harina </p>
+<body>
+    <header class="encabezado">
+        <div class="logo">
+            <h2>Black Bake</h2>
+            <span>BAKERY & DESSERTS</span>
+        </div>
+        <nav class="navegacion">
+            <a href="index.html">Inicio</a>
+            <a href="postres.html">Postres</a>
+            <a href="nosotros.html">Nosotros</a>
+        </nav>
+    </header>
+    <main>
+        <section class="presentacion">
+            <h1>Nuestros postres</h1>
+            <p>Descubre nuestra variedad de postres y encuentra tu favorito.</p>
+        </section>
+
+        <section class="buscador">
+            <h2>Encuentra tu postre ideal</h2>
+            <div class="barraBusqueda">
+                <span aria-hidden="true" &#128269></span>
+                <input type="search" id="buscarPostre" placeholder="Busca un postre..." aria-label="Buscar postres">
+            </div>
+
+            <div class="categorias">
+                <h3>Explora por categorias</h3>
+                <div class="listaCategorias">
+                    <button type="button" data-category="dulces">Dulces</button>
+
+                    <button type="button" data-category="acidos">Acidos</button>
+
+                    <button type="button" data-category="chocolatados">Chocolatados</button>
+
+                    <button type="button" data-category="frutales">Frutales</button>
+
+                    <button type="button" data-category="horneados">Horneados</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalogo">
+            <div class="tituloCatalogo">
+                <h2>Catalogo de postres</h2>
+                <p>Conoce nuestros productos</p>
+            </div>
+
+            <div class="contenedorTarjetas">
+                <article class="tarjetaPostre" data-category="chocolatados dulces"
+                    data-search="brownie chocolate cacao">
+
+                    <a href="postres/brownie.html">
+
+                        <img src="Imagenes/Brownie1.jpg" alt="Brownie de chocolate">
+
+                        <div class="informacionTarjeta">
+                            <h3>Brownie</h3>
+                            <p>Delicioso buzcocho de chocolate con textura densa.</p>
+                            <span>Ver postre</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjetaPostre" data-category="dulces horneados" data-search="cupcake pastel vainilla">
+
+                    <a href="postres/cupcake.html">
+
+                        <img src="Imagenes/cupcakes-1.webp" alt="Cupcake decorado">
+
+                        <div class="informacionTarjeta">
+                            <h3>Cupcake</h3>
+                            <p>Pequeño pastel individual, suave y esponjoso.</p>
+                            <span>Ver postre</span>
+                        </div>
+                    </a>
+
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="piePagina">
+        <p>
+            %copy; 2026 Black Bake.
+            Todos los derechos reservados.
+        </p>
+    </footer>
 </body>
+
 </html>

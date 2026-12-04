@@ -62,3 +62,69 @@ body {
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
+
+/* navegacion de la pagina nosotros.html */
+.Encabezado-nosotros {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 2px solid #49372B;
+}
+
+.logo-nosotros h2 {
+    color: white;
+    margin: 0;
+}
+
+.logo-nosotros span {
+    color: white;
+    font-size: 10px;
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    background-color: #49372B;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 6px;
+}
+.menu a:hover {
+    background-color: #8B5E3C;
+    color: white;
+}
+.contenido-nosotros { 
+    padding: 20px 40px;
+    color: #e3dede;
+    display: flex;
+    flex-direction: column; 
+}
+.contenido-nosotros h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.contenido-nosotros p {
+    max-width: 650px;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+.piePagina {
+    border-top: 1px solid #49372B;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #f5e6d3;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+.piePagina p {
+    color: #C7B6A5;
+    font-size: 13px;
+}

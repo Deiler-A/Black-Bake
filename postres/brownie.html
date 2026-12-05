@@ -3,9 +3,190 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Brownie | Black Bake</title>
+
+    <link rel="stylesheet" href="../postres.css">
+
+    <link rel="stylesheet" href="detalle-postres.css">
+
 </head>
 <body>
+
+    <header class="encabezado">
+        <div class="logo">
+            <h2>Black Bake</h2>
+            <span>BAKERY & DESSERTS</span>
+        </div>
+
+        <nav class="navegacion">
+            <a href="../index.html">Inicio</a>
+            <a href="../postres.html">Postres</a>
+            <a href="../nosotros.html">Nosotros</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="detallePostre">
+
+            <div class="imagenDetalle">
+                <img src="../Imagenes/Brownie1.jpg" alt="Brownie de chocolate">
+            </div>
+
+            <div class="textoDetalle">
+                <span class="etiqueta">Nuestro postre</span>
+
+                <h1>Brownie de chocolate</h1>
+
+                <p>
+                    Disfruta de un delicioso brownie de chocolate,
+                    con una textura suave por dentro y ligeramente
+                    crujiente por fuera. Es perfecto para compartir
+                    en familia o acompañar con tu bebida favorita.
+                </p>
+
+                <p class="descripcionExtra">
+                    Una opcion ideal para los amantes del chocolate.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="contenidoReceta">
+
+            <h2>Ingredientes</h2>
+
+            <p>
+                Estos son los ingredientes necesarios para preparar
+                nuestro brownie.
+            </p>
+
+            <div class="calculadora">
+
+                <h3>Calcula tus ingredientes</h3>
+
+                <label for="porcionesBrownie">
+                    ¿Cuantas porciones deseas preparar?
+                </label>
+
+                <input
+                    type="number"
+                    id="porcionesBrownie"
+                    min="1"
+                    max="20"
+                    value="4"
+                    oninput="calcularIngredientes('listaBrownie', 'porcionesBrownie', 4)"
+                >
+
+                <p class="notaCalculadora">
+                    La receta original esta calculada para 4 porciones.
+                </p>
+
+            </div>
+
+            <ul class="listaIngredientes" id="listaBrownie">
+
+                <li>
+                    <span>Chocolate oscuro</span>
+                    <strong class="cantidad" data-cantidad="200" data-unidad="g">200 g</strong>
+                </li>
+
+                <li>
+                    <span>Mantequilla</span>
+                    <strong class="cantidad" data-cantidad="100" data-unidad="g">100 g</strong>
+                </li>
+
+                <li>
+                    <span>Azucar</span>
+                    <strong class="cantidad" data-cantidad="150" data-unidad="g">150 g</strong>
+                </li>
+
+                <li>
+                    <span>Huevos</span>
+                    <strong class="cantidad" data-cantidad="2" data-unidad="">2</strong>
+                </li>
+
+                <li>
+                    <span>Harina de trigo</span>
+                    <strong class="cantidad" data-cantidad="80" data-unidad="g">80 g</strong>
+                </li>
+
+                <li>
+                    <span>Cacao en polvo</span>
+                    <strong class="cantidad" data-cantidad="20" data-unidad="g">20 g</strong>
+                </li>
+
+                <li>
+                    <span>Esencia de vainilla</span>
+                    <strong class="cantidad" data-cantidad="5" data-unidad="ml">5 ml</strong>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <section class="contenidoReceta">
+
+            <h2>Preparacion</h2>
+
+            <p>
+                Sigue estos pasos para preparar nuestro brownie.
+            </p>
+
+            <ol class="pasosReceta">
+
+                <li>
+                    Derrite el chocolate junto con la mantequilla
+                    a fuego bajo o utilizando el microondas.
+                </li>
+
+                <li>
+                    En otro recipiente mezcla los huevos con el
+                    azucar hasta integrar los ingredientes.
+                </li>
+
+                <li>
+                    Agrega el chocolate derretido y la esencia
+                    de vainilla. Mezcla nuevamente.
+                </li>
+
+                <li>
+                    Incorpora la harina y el cacao en polvo
+                    poco a poco hasta obtener una mezcla uniforme.
+                </li>
+
+                <li>
+                    Vierte la mezcla en un molde previamente
+                    engrasado.
+                </li>
+
+                <li>
+                    Lleva al horno precalentado a 180 grados
+                    durante aproximadamente 25 a 30 minutos.
+                </li>
+
+                <li>
+                    Deja enfriar, corta en porciones y disfruta.
+                </li>
+
+            </ol>
+
+        </section>
+
+        <div class="volverPostres">
+            <a href="../postres.html">Volver al catalogo</a>
+        </div>
+
+    </main>
+
+    <footer class="piePagina">
+        <p>
+            &copy; 2026 Black Bake.
+            Todos los derechos reservados.
+        </p>
+    </footer>
+
+    <script src="recetas.js"></script>   
     
 </body>
 </html>

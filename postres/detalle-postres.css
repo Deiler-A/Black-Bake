@@ -1,0 +1,205 @@
+
+/* Presentacion principal de cada postre */
+.detallePostre {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.imagenDetalle {
+    width: 100%;
+    max-width: 450px;
+}
+
+.imagenDetalle img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #49372B;
+}
+
+.textoDetalle {
+    max-width: 550px;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: #D6A77A;
+    background-color: #38251E;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.textoDetalle h1 {
+    color: #F2E5D5;
+    font-size: 32px;
+    margin: 18px 0;
+}
+
+.textoDetalle p {
+    color: #C7B6A5;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.descripcionExtra {
+    color: #D6A77A !important;
+}
+
+/* Secciones de ingredientes y preparacion */
+.contenidoReceta {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #38251E;
+    border: 1px solid #49372B;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.contenidoReceta h2 {
+    color: #F2E5D5;
+    text-align: center;
+    font-size: 25px;
+}
+
+.contenidoReceta p {
+    color: #C7B6A5;
+    line-height: 1.6;
+}
+
+/* Calculadora de ingredientes */
+.calculadora {
+    background-color: #171412;
+    border: 1px solid #49372B;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.calculadora h3 {
+    color: #F2E5D5;
+    margin-top: 0;
+}
+
+.calculadora label {
+    display: block;
+    color: #C7B6A5;
+    margin-bottom: 12px;
+}
+
+.calculadora input {
+    width: 100%;
+    max-width: 150px;
+    padding: 12px;
+    border: 1px solid #8B5E3C;
+    border-radius: 7px;
+    background-color: #F2E5D5;
+    color: #171412;
+    font-size: 17px;
+    text-align: center;
+}
+
+.calculadora input:focus {
+    outline: 2px solid #D6A77A;
+}
+
+.notaCalculadora {
+    font-size: 13px;
+}
+
+/* Lista de ingredientes */
+.listaIngredientes {
+    list-style: none;
+    padding: 0;
+}
+
+.listaIngredientes li {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 13px 10px;
+    border-bottom: 1px solid #49372B;
+    color: #C7B6A5;
+}
+
+.listaIngredientes strong {
+    color: #D6A77A;
+    white-space: nowrap;
+}
+
+/* Pasos de preparacion */
+.pasosReceta {
+    color: #C7B6A5;
+    line-height: 1.8;
+    padding-left: 25px;
+}
+
+.pasosReceta li {
+    padding: 7px 0;
+}
+
+/* Boton para regresar al catalogo */
+.volverPostres {
+    margin: 35px 20px;
+}
+
+.volverPostres a {
+    display: inline-block;
+    background-color: #49372B;
+    color: #F2E5D5;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.volverPostres a:hover {
+    background-color: #8B5E3C;
+}
+
+/* Adaptacion para pantallas grandes */
+@media (min-width: 900px) {
+
+    .detallePostre {
+        flex-direction: row;
+        text-align: left;
+        gap: 40px;
+    }
+
+    .imagenDetalle img {
+        height: 320px;
+    }
+
+    .textoDetalle h1 {
+        font-size: 36px;
+    }
+}
+
+/* Adaptacion para celulares */
+@media (max-width: 500px) {
+
+    .contenidoReceta {
+        margin: 20px 12px;
+        padding: 18px;
+    }
+
+    .imagenDetalle img {
+        height: 220px;
+    }
+
+    .textoDetalle h1 {
+        font-size: 26px;
+    }
+
+    .listaIngredientes li {
+        font-size: 14px;
+    }
+}

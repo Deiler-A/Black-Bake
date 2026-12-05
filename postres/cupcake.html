@@ -3,9 +3,192 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cupcake | Black Bake</title>
+
+    <link rel="stylesheet" href="../postres.css">
+
+    <link rel="stylesheet" href="detalle-postres.css">
+
 </head>
+
 <body>
     
+    <header class="encabezado">
+        <div class="logo">
+            <h2>Black Bake</h2>
+            <span>BAKERY & DESSERTS</span>
+        </div>
+
+        <nav class="navegacion">
+            <a href="../index.html">Inicio</a>
+            <a href="../postres.html">Postres</a>
+            <a href="../nosotros.html">Nosotros</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="detallePostre">
+
+            <div class="imagenDetalle">
+                <img src="../Imagenes/cupcakes-1.webp" alt="Cupcake de vainilla">
+            </div>
+
+            <div class="textoDetalle">
+                <span class="etiqueta">Nuestro postre</span>
+
+                <h1>Cupcake de vainilla</h1>
+
+                <p>
+                    Un pequeño pastel de vainilla con una textura
+                    suave y esponjosa. Su presentacion y sabor lo
+                    convierten en una excelente opcion para
+                    cumpleaños, reuniones y ocasiones especiales.
+                </p>
+
+                <p class="descripcionExtra">
+                    Un postre sencillo y delicioso para disfrutar
+                    en cualquier momento.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="contenidoReceta">
+
+            <h2>Ingredientes</h2>
+
+            <p>
+                Prepara los siguientes ingredientes para elaborar
+                tus cupcakes.
+            </p>
+
+            <div class="calculadora">
+
+                <h3>Calcula tus ingredientes</h3>
+
+                <label for="porcionesCupcake">
+                    ¿Cuantos cupcakes deseas preparar?
+                </label>
+
+                <input
+                    type="number"
+                    id="porcionesCupcake"
+                    min="1"
+                    max="30"
+                    value="6"
+                    oninput="calcularIngredientes('listaCupcake', 'porcionesCupcake', 6)"
+                >
+
+                <p class="notaCalculadora">
+                    La receta original esta calculada para 6 cupcakes.
+                </p>
+
+            </div>
+
+            <ul class="listaIngredientes" id="listaCupcake">
+
+                <li>
+                    <span>Harina de trigo</span>
+                    <strong class="cantidad" data-cantidad="180" data-unidad="g">180 g</strong>
+                </li>
+
+                <li>
+                    <span>Azucar</span>
+                    <strong class="cantidad" data-cantidad="120" data-unidad="g">120 g</strong>
+                </li>
+
+                <li>
+                    <span>Mantequilla</span>
+                    <strong class="cantidad" data-cantidad="100" data-unidad="g">100 g</strong>
+                </li>
+
+                <li>
+                    <span>Huevos</span>
+                    <strong class="cantidad" data-cantidad="2" data-unidad="">2</strong>
+                </li>
+
+                <li>
+                    <span>Leche</span>
+                    <strong class="cantidad" data-cantidad="120" data-unidad="ml">120 ml</strong>
+                </li>
+
+                <li>
+                    <span>Polvo para hornear</span>
+                    <strong class="cantidad" data-cantidad="6" data-unidad="g">6 g</strong>
+                </li>
+
+                <li>
+                    <span>Esencia de vainilla</span>
+                    <strong class="cantidad" data-cantidad="5" data-unidad="ml">5 ml</strong>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <section class="contenidoReceta">
+
+            <h2>Preparacion</h2>
+
+            <p>
+                Sigue estos pasos para preparar tus cupcakes.
+            </p>
+
+            <ol class="pasosReceta">
+
+                <li>
+                    Mezcla la mantequilla con el azucar hasta
+                    conseguir una consistencia cremosa.
+                </li>
+
+                <li>
+                    Agrega los huevos uno por uno y mezcla
+                    hasta integrar.
+                </li>
+
+                <li>
+                    Incorpora la leche y la esencia de vainilla.
+                </li>
+
+                <li>
+                    Agrega la harina y el polvo para hornear
+                    poco a poco.
+                </li>
+
+                <li>
+                    Reparte la mezcla en moldes para cupcakes,
+                    llenando aproximadamente dos terceras partes.
+                </li>
+
+                <li>
+                    Hornea a 180 grados durante 18 a 22 minutos,
+                    o hasta que al introducir un palillo salga limpio.
+                </li>
+
+                <li>
+                    Deja enfriar y decora al gusto antes de servir.
+                </li>
+
+            </ol>
+
+        </section>
+
+        <div class="volverPostres">
+            <a href="../postres.html">Volver al catalogo</a>
+        </div>
+
+    </main>
+
+    <footer class="piePagina">
+        <p>
+            &copy; 2026 Black Bake.
+            Todos los derechos reservados.
+        </p>
+    </footer>
+
+    <script src="recetas.js"></script>
+
+
 </body>
 </html>
